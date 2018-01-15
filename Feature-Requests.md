@@ -55,3 +55,37 @@
 - Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding one extra wave. Also See-Bot is quite useless after the module change.
 
 - Show the map type when you go into a lobby via `Play with Others`.
+
+
+### Classes
+
+- See [this awesome post](https://www.reddit.com/r/FORTnITE/comments/7loiya/its_time_for_pve_players_get_some_qol_buffs/droobwm/) by /u/Foryner for a few suggestions.
+
+
+## Technical
+
+- Add a way to start the game directly into Save the World or Battle Royale mode, skipping the selection screen.
+
+- Make the end of the game screens faster, having to hit ESC twice and then still having to wait for the timer is super weird. Maybe merge both points and chest screens.
+
+- Add votekicking to missions.
+
+- Make chat window flash when there is a new message.
+
+- Ability to switch the audio output device in-game.
+
+- In-game display that shows how long the current event is going to last.
+
+- Consolidate more world chat servers, some of them are super empty.
+
+- Enable team chat in game lobby.
+
+- Make stack caps more noticable in the UI, add a warning or a blinking border or something like that. Ran around with 1000 people for ages without knowing there is a cap.
+
+- Load the player config file a bit earlier in the loading process so the first sound you hear is not super loud.
+
+- Make side/daily quest objectives show up on the map consistently. Currently some show up, some don't.
+
+- Add an official API for the inventory, squads etc that lets players build tools for survivor min-maxing or other fancy stuff.
+
+- Add an option to reduce FPS when the game is in the background.
