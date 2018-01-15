@@ -1,9 +1,8 @@
-### The Invite System
+# The Invite System
 
 The current invite system is super annoying and overly complex for what it could be.
 
-
-#### Current flow:
+## Current flow
 
 - You get a popup that says `XXX has invited you! [OPEN]`
 - Clicking `OPEN` opens the `Party Finder` UI
@@ -11,7 +10,7 @@ The current invite system is super annoying and overly complex for what it could
 - Clicking on the name of the person in the `Friends` section does not offer a [JOIN] button, you HAVE to click on the same person's name in the `Party Invites`section to get this button to show up.
 - Clicking on the [INVITE] button does not decline the invite of the other person so both are still pending.
 
-#### Proposed flow:
+### Proposed flow
 
 - You get a popup that says `XXX has invited you to $ACTIVITY|his group! [ACCEPT] [DECLINE] [MORE INFO]`
 - When the game is minimized/in the background, the Windows task bar flashes the Fortnite icon to bring attention to it.

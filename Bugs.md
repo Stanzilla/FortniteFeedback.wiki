@@ -68,7 +68,7 @@
 
 - Ralphie's Revenge sill shows 1 star after being evolved 3 times.
 
-# Questionable Design
+## Questionable Design
 
 - Evolving to 4 star still defaults weapons to obsidian instead of asking for choice/confirmation.
 

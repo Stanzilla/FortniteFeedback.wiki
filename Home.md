@@ -1,1 +1,1 @@
-Welcome to the FortniteFeedback wiki!
+# Welcome to the Fortnite Feedback wiki

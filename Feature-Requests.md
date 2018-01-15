@@ -56,11 +56,9 @@
 
 - Show the map type when you go into a lobby via `Play with Others`.
 
-
 ### Classes
 
 - See [this awesome post](https://www.reddit.com/r/FORTnITE/comments/7loiya/its_time_for_pve_players_get_some_qol_buffs/droobwm/) by /u/Foryner for a few suggestions.
-
 
 ## Technical
 
