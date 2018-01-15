@@ -64,7 +64,7 @@
 
 - Corrosive Blade is still broken, capping out at 10k (physical)/ 5k (elemental)
 
-- Only the party leader can invite others whilst in a mission even if it's set to public. For others trying to join thru friendslist, they can only join the party leader, all other member's game are listed as Private.
+- Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
 - Ralphie's Revenge sill shows 1 star after being evolved 3 times.
 
