@@ -1,3 +1,5 @@
+# Bugs
+
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
 - Can't see player names in party list/screen when they join during a mission.
@@ -65,3 +67,15 @@
 - Only the party leader can invite others whilst in a mission even if it's set to public. For others trying to join thru friendslist, they can only join the party leader, all other member's game are listed as Private.
 
 - Ralphie's Revenge sill shows 1 star after being evolved 3 times.
+
+# Questionable Design
+
+- Evolving to 4 star still defaults weapons to obsidian instead of asking for choice/confirmation.
+
+- `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
+
+- `Super People Llamas` give heroes in addition to survivors. Intended?
+
+- Many people abuse the failsafe on `Fight the Storm` missions where it gets significantly easier after you fail the mission once.
+
+- It costs less to craft up a Legendary Sarah Claus from Epic quality than to buy her directly. Intended?
