@@ -34,43 +34,33 @@
 
 - Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
 
-- Radar Towers need a nerf to the BluGlo requirements and maybe use the range of the second expand by default to make them more attractive.
-
-- Defenders: Unlimited ammo and no durability reduce on weapons probably enough to make them useful? More in [this great thread](https://www.reddit.com/r/FORTnITE/comments/7lb0xy/discussion_defenders/) by /u/Persona1st
-
-- Missions that don't involve building should use a different XP/Chest at the End calculation than missions that do so you don't have to spam floors at the end to get a better chest.
-
 - BluGlo: It is a bit underused atm, maybe make give the boost pylons on the map a larger radius and make them last forever? Add vehicles you can get at certain stations for BluGlo so you can travel the map a bit faster?
 
 - Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 
 - Energy: Please uncouple it from usable abilities. Not being able to sprint because you have to plan around your cooldowns is not fun.
 
-- Hero upgrades: Upgrading a Hero from Epic to Legendary takes 4 weeks when there is no event that rewards extra Flux. Feels a bit too long?
-
 - Hero quad presets.
 
 - Add a way to inspect player profiles via chat so we can look at people before we invite them.
 
-- Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding one extra wave. Also See-Bot is quite useless after the module change.
-
 - Show the map type when you go into a lobby via `Play with Others`.
 
-### Classes
-
-- See [this awesome post](https://www.reddit.com/r/FORTnITE/comments/7loiya/its_time_for_pve_players_get_some_qol_buffs/droobwm/) by /u/Foryner for a few suggestions.
+- Ability to place low-wall traps on the 1/2 floors that have the low walls.
 
 ## Technical
 
-- Add a way to start the game directly into Save the World or Battle Royale mode, skipping the selection screen.
+- Add a way to start the game directly into `Save the World` or `Battle Royale` mode, skipping the selection screen.
 
-- Make the end of the game screens faster, having to hit ESC twice and then still having to wait for the timer is super weird. Maybe merge both points and chest screens.
+- Make the end of the game screens faster, having to hit `ESC` twice and then still having to wait for the timer is super weird. Maybe merge both points and chest screens.
 
 - Add votekicking to missions.
 
 - Make chat window flash when there is a new message.
 
 - Ability to switch the audio output device in-game.
+
+- Ability to mute audio via a keybind.
 
 - In-game display that shows how long the current event is going to last.
 

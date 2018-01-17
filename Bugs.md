@@ -48,8 +48,6 @@
 
 - Can't see other players messages in chat sometimes.
 
-- Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
-
 - When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
 
 - Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg)
@@ -60,13 +58,15 @@
 
 - You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
 
-- Quest: `NEED MORE BLUGLO` in Canny Valley (0/2 BluGlo Siphon in 70+ Missions, rewarding 5 Active Powercell) only requires you to 1/3 the Siphons. Other quests like that usually required 3/3.
+- Quest: `Need more BluGlo` in Canny Valley (0/2 BluGlo Siphon in 70+ Missions, rewarding 5 Active Powercell) only requires you to 1/3 the Siphons. Other quests like that usually required 3/3.
 
-- Corrosive Blade is still broken, capping out at 10k (physical)/ 5k (elemental)
+- `Corrosive Blade` is still broken, capping out at 10k (physical)/ 5k (elemental)
 
 - Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
-- Ralphie's Revenge sill shows 1 star after being evolved 3 times.
+- `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
+
+- When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
 ## Questionable Design
 
