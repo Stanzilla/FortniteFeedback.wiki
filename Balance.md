@@ -4,7 +4,7 @@
 
 - Defenders: Unlimited ammo and no durability reduce on weapons probably enough to make them useful? More in [this great thread](https://www.reddit.com/r/FORTnITE/comments/7lb0xy/discussion_defenders/) by /u/Persona1st
 
-## Missions
+## Maps & Missions
 
 - Mini Boss traits need some trait combination vetting, some are way too hard, some way too easy.
 
@@ -12,9 +12,11 @@
 
 - Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding the first assault wave. Also See-Bot is quite useless after the module change.
 
-- Missions that don't involve building should use a different XP/Chest at the End calculation than missions that do so you don't have to spam floors at the end to get a better chest.
+- Missions that don't involve building should use a different XP/Chest calculation than missions that do, so you don't have to spam floors at the end to get a better chest.
 
-- Radar Towers need a nerf to the BluGlo requirements and maybe use the range of the second expand by default to make them more attractive.
+- `Radar Towers` need a nerf to the BluGlo requirements and maybe use the range of the second expand step by default to make them more attractive.
+
+- Speed up the "building up" animation of module bots in `Repair the Shelter`
 
 ## Classes
 

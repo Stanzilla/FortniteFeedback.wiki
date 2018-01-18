@@ -2,7 +2,7 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- Can't see player names in party list/screen when they join during a mission. Also bugs out since 2.2 and shows like this: [Screenshot](https://i.imgur.com/uBHxD0V.png)
+- Can't see player names in party list/screen when they join during a mission. Also bugs out since 2.2.0 and shows up like this: [Screenshot](https://i.imgur.com/uBHxD0V.png)
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
@@ -18,23 +18,17 @@
 
 - Encampment enemies can still spawn/run under terrain.
 
-- Lots of crashes/disconnects still happening.
-
 - Players still randomly get kicked out of the party after a mission ends.
-
-- Wall Launcher schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
 
 - Only the first person that hits a loot llama can see the hit multiplier circle.
 
 - Submitting feedback lags the client for 5+ seconds.
 
-- The "Add Friend" button is shown on the victory screen even though you are already friends.
-
 - `Sorry the item you were trying to edit was changed` - error before mission rewards screen. [Screenshot](https://i.imgur.com/rXWBIk4.png)
 
 - If you disconnect during a mission and then reconnect you don't get all the points credited that you had before.
 
-- Transformation Keys are still bugged. I picked `Epic Survivor` but ended up using/wasting `Legendary Outlander` Key. Sometimes it just uses a different key than the one selected as well.
+- Transformation Keys are still bugged. I picked `Epic Survivor` but ended up using/wasting `Legendary Outlander` Key. Sometimes it just uses a different key than the one selected.
 
 - You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
 
@@ -60,22 +54,43 @@
 
 - Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
-- `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
-
 - When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
-- End game score table text is broken. (Font is garbage)
+
+## Items
+
+- Energy power coloring of weapons is broken, it now colors the whole thing instead of just the tip. [Screenshot](https://imgur.com/a/SEfLF)
+
+- `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
+
+- `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
+
+
+## Skills and Perks
+
+- Tooltips for `Hearty Blade` and `Hearty Blows` show total health healed based off the hero healing modifier of the last highlighted hero.
+
+- Tooltip for `Hearty Strikes` (tactical bonus) shows total health healed like above, however it incorrectly states it is 'base health'.
+
+- `Blitzen Base Kyle` perk `Base M.D.` tooltip still shows incorrect values for the healing done. It says 13 base health, but in reality heals for 15 base health.
+
+- `Fragment Flurry Jess` support squad bonus `Energized` tooltip still incorrectly shows a bonus of 10% even when evolved. (patch v2.1.0)
+
+- The '4-hit melee life gain' perks do NOT stack with `Sarah Claus` `Hearty Strikes` tactical perk. (patch v2.1.0)
+
+- The `Hearty Strikes` tactical perk has no effect at all even when using a weapon besides hardware or swords on `Blitzen Kyle` and `Sarah Claus` respectively. (patch v2.1.0)
+
+- `Survivalist` tactical perk still does not stack with `Survivalist` hero perk, despite no mention otherwise. (pre-patch v2.1.0)
+
+- If a hero with the `Survivalist` hero perk uses the `Survivalist` tactical perk, it only gives the hero perk healing (base 5), regardless of the tactical perk healing for twice as much (base 10). (pre-patch v2.1.0)
+
 
 ## Questionable Design
 
-- Evolving to 4 star still defaults weapons to obsidian instead of asking for choice/confirmation.
+- Evolving to 4 star still defaults weapons to `Obsidian` instead of asking for choice/confirmation.
 
 - `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
 
-- `Super People Llamas` give heroes in addition to survivors. Intended?
+- `Super People Llamas` give heroes in addition to survivors.
 
-- Many people abuse the failsafe on `Fight the Storm` missions where it gets significantly easier after you fail the mission once.
-
-- It costs less to craft up a Legendary Sarah Claus from Epic quality than to buy her directly. Intended?
-
-- Energy power coloring of weapons is broken, it now colors the whole thing instead of just the tip. [Screenshot](https://imgur.com/a/SEfLF)
+- It costs less to craft up a Legendary `Sarah Claus` from epic quality than to buy her directly.

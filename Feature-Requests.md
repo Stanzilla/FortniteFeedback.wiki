@@ -8,7 +8,7 @@
 
 - A new mission type where you can only use traps, no weapons.
 
-- Use the `Survive the Storm` voting screen to start most objectives in missions. On Windows, make the taskbar icon flash when the game is in the background.
+- Use the `Survive the Storm` voting screen to start main objectives in missions.
 
 - Let walls/floors cut into terrain when building, like it can in PvP.
 
@@ -58,11 +58,13 @@
 
 - Make chat window flash when there is a new message.
 
+- On Windows, make the taskbar icon flash when the game is in the background and a mission starts, you get a chat msg or there is a vote up.
+
 - Ability to switch the audio output device in-game.
 
 - Ability to mute audio via a keybind.
 
-- In-game display that shows how long the current event is going to last.
+- In-game display of the hidden `Commander Level`
 
 - Consolidate more world chat servers, some of them are super empty.
 
