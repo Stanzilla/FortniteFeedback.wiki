@@ -2,13 +2,11 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- Can't see player names in party list/screen when they join during a mission.
+- Can't see player names in party list/screen when they join during a mission. Also bugs out since 2.2 and shows like this: [Screenshot](https://i.imgur.com/uBHxD0V.png)
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
 - Soldier grenades will use energy and consume a grenade but not throw it if you spam the button while holding down left click.
-
-- Before the mission end screen, a white square appears in the middle of the screen. Started with 1.10.
 
 - Can't shoot anomaly shards anymore.
 
@@ -25,8 +23,6 @@
 - Players still randomly get kicked out of the party after a mission ends.
 
 - Wall Launcher schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
-
-- Walls and floors now sometimes lag when created, causing you to fall through your just created objects.
 
 - Only the first person that hits a loot llama can see the hit multiplier circle.
 
@@ -68,6 +64,8 @@
 
 - When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
+- End game score table text is broken. (Font is garbage)
+
 ## Questionable Design
 
 - Evolving to 4 star still defaults weapons to obsidian instead of asking for choice/confirmation.
@@ -79,3 +77,5 @@
 - Many people abuse the failsafe on `Fight the Storm` missions where it gets significantly easier after you fail the mission once.
 
 - It costs less to craft up a Legendary Sarah Claus from Epic quality than to buy her directly. Intended?
+
+- Energy power coloring of weapons is broken, it now colors the whole thing instead of just the tip. [Screenshot](https://imgur.com/a/SEfLF)
