@@ -8,13 +8,11 @@
 
 - Soldier grenades will use energy and consume a grenade but not throw it if you spam the button while holding down left click.
 
-- Can't shoot anomaly shards anymore.
+- Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
 
 - Sometimes the players face away on the victory summary screen.
-
-- The melee sound of life leech monsters is still super loud and so is the "Ho ho ho" Santa Husk one.
 
 - Encampment enemies can still spawn/run under terrain.
 
@@ -56,6 +54,17 @@
 
 - When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
+- Most UI elements are not very well aligned to each other, see [Screenshot](https://i.imgur.com/aWd5U4x.png)
+
+- Sometimes quest and expedition collection screens are freezing up and not allowing you to collect your rewards.
+
+- Sometimes AI monsters freeze and don’t do anything and can’t be killed.
+
+- Daily mission objectives are no longer glowing. Still have an "!" on the map
+
+- Destroyed traps still don't subtract from the build limit during missions
+
+- There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
 
 ## Items
 
@@ -84,6 +93,9 @@
 
 - If a hero with the `Survivalist` hero perk uses the `Survivalist` tactical perk, it only gives the hero perk healing (base 5), regardless of the tactical perk healing for twice as much (base 10). (pre-patch v2.1.0)
 
+- `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
+
+- `TEDDY`'s range was seemlingly reduced to 1 tile
 
 ## Questionable Design
 

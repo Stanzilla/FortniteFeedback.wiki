@@ -10,7 +10,7 @@
 
 - Reduce enemy kill count requirement of the first part of `Evacuate the Shelter`.
 
-- Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding the first assault wave. Also See-Bot is quite useless after the module change.
+- Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding the first assault wave as a bonus if you are really fast with finding them. Also See-Bot is quite useless after the module change.
 
 - Missions that don't involve building should use a different XP/Chest calculation than missions that do, so you don't have to spam floors at the end to get a better chest.
 
