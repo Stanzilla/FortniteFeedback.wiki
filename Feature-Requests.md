@@ -48,6 +48,8 @@
 
 - Ability to place low-wall traps on the 1/2 floors that have the low walls.
 
+- Soldiers: Let us cancel `Minigun` or let use use `Healing Injection` during it.
+
 ## Technical
 
 - Add a way to start the game directly into `Save the World` or `Battle Royale` mode, skipping the selection screen.
