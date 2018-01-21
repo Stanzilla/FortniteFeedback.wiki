@@ -74,7 +74,6 @@
 
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
 
-
 ## Skills and Perks
 
 - Tooltips for `Hearty Blade` and `Hearty Blows` show total health healed based off the hero healing modifier of the last highlighted hero.

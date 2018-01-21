@@ -48,7 +48,7 @@
 
 - Ability to place low-wall traps on the 1/2 floors that have the low walls.
 
-- Soldiers: Let us cancel `Minigun` or let use use `Healing Injection` during it.
+- Soldiers: Let us cancel `Minigun` or let use use `Adrenaline Rush` during it.
 
 ## Technical
 
