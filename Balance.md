@@ -6,6 +6,8 @@
 
 ## Maps & Missions
 
+- Missions in general are a bit too long, "let's do a quick Fortnite mission before I have to go" is not a thing, it should be.
+
 - Mini Boss traits need some trait combination vetting, some are way too hard, some way too easy.
 
 - Reduce enemy kill count requirement of the first part of `Evacuate the Shelter`.
