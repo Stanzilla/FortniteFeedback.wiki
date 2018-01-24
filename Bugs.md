@@ -36,6 +36,8 @@
 
 - Can't see other players messages in chat sometimes.
 
+- Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
+
 - When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
 
 - Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg)
