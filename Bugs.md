@@ -2,7 +2,7 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- Can't see player names in party list/screen when they join during a mission. Also bugs out since 2.2.0 and shows up like this: [Screenshot](https://i.imgur.com/uBHxD0V.png)
+- Can't see player names in party list/screen when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
@@ -11,8 +11,6 @@
 - Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
-
-- Sometimes the players face away on the victory summary screen.
 
 - Encampment enemies can still spawn/run under terrain.
 
@@ -68,9 +66,11 @@
 
 - There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
 
-## Items
+- AZERTY keyboards unable to bind properly
 
-- Energy power coloring of weapons is broken, it now colors the whole thing instead of just the tip. [Screenshot](https://imgur.com/a/SEfLF)
+- At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
+
+## Items
 
 - `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
 
@@ -95,8 +95,6 @@
 - If a hero with the `Survivalist` hero perk uses the `Survivalist` tactical perk, it only gives the hero perk healing (base 5), regardless of the tactical perk healing for twice as much (base 10). (pre-patch v2.1.0)
 
 - `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
-
-- `TEDDY`'s range was seemlingly reduced to 1 tile
 
 ## Questionable Design
 
