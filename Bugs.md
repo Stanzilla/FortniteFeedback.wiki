@@ -66,8 +66,6 @@
 
 - There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
 
-- AZERTY keyboards unable to bind properly
-
 - At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
 
 ## Items

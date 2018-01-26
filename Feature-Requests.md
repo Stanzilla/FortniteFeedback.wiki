@@ -50,6 +50,8 @@
 
 - Soldiers: Let us cancel `Minigun` or let use use `Adrenaline Rush` during it.
 
+- Reduce screen shake from `Air Strike`
+
 ## Technical
 
 - Add a way to start the game directly into `Save the World` or `Battle Royale` mode, skipping the selection screen.
@@ -66,7 +68,7 @@
 
 - Ability to mute audio via a keybind.
 
-- In-game display of the hidden `Commander Level`
+- In-game display of the hidden `Commander Level`.
 
 - Consolidate more world chat servers, some of them are super empty.
 
