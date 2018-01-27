@@ -2,7 +2,7 @@
     "name": "fortnitefeedback",
     "version": "1.0.0",
     "scripts": {
-        "merge": "merge main"
+        "merge": "del main\\merged.md && merge main"
     },
     "devDependencies": {
         "merge-md": "1.0.3"

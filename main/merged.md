@@ -6,6 +6,8 @@
 
 ## Maps & Missions
 
+- Missions in general are a bit too long, "let's do a quick Fortnite mission before I have to go" is not a thing, it should be.
+
 - Mini Boss traits need some trait combination vetting, some are way too hard, some way too easy.
 
 - Reduce enemy kill count requirement of the first part of `Evacuate the Shelter`.
@@ -26,7 +28,7 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- Can't see player names in party list/screen when they join during a mission. Also bugs out since 2.2.0 and shows up like this: [Screenshot](https://i.imgur.com/uBHxD0V.png)
+- Can't see player names in party list/screen when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
@@ -35,8 +37,6 @@
 - Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
-
-- Sometimes the players face away on the victory summary screen.
 
 - Encampment enemies can still spawn/run under terrain.
 
@@ -60,9 +60,11 @@
 
 - Can't see other players messages in chat sometimes.
 
+- Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
+
 - When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
 
-- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg)
+- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screensho 2](https://i.imgur.com/pwTCkqm.jpg)
 
 - Due to difference in width calculation, med kits can spawn outside of the dome that indicate their spawn area. [Screenshot](https://i.imgur.com/VLUYH5R.jpg)
 
@@ -90,14 +92,13 @@
 
 - There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
 
-## Items
+- At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
 
-- Energy power coloring of weapons is broken, it now colors the whole thing instead of just the tip. [Screenshot](https://imgur.com/a/SEfLF)
+## Items
 
 - `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
 
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
-
 
 ## Skills and Perks
 
@@ -118,8 +119,6 @@
 - If a hero with the `Survivalist` hero perk uses the `Survivalist` tactical perk, it only gives the hero perk healing (base 5), regardless of the tactical perk healing for twice as much (base 10). (pre-patch v2.1.0)
 
 - `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
-
-- `TEDDY`'s range was seemlingly reduced to 1 tile
 
 ## Questionable Design
 
@@ -181,7 +180,9 @@
 
 - Ability to place low-wall traps on the 1/2 floors that have the low walls.
 
-- Soldiers: Let us cancel `Minigun` or let use use `Healing Injection` during it.
+- Soldiers: Let us cancel `Minigun` or let use use `Adrenaline Rush` during it.
+
+- Reduce screen shake from `Air Strike`
 
 ## Technical
 
@@ -199,7 +200,7 @@
 
 - Ability to mute audio via a keybind.
 
-- In-game display of the hidden `Commander Level`
+- In-game display of the hidden `Commander Level`.
 
 - Consolidate more world chat servers, some of them are super empty.
 
