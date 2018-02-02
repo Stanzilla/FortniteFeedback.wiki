@@ -12,6 +12,8 @@
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
 
+- Sometimes the players face away on the victory summary screen.
+
 - Encampment enemies can still spawn/run under terrain.
 
 - Players still randomly get kicked out of the party after a mission ends.
@@ -38,7 +40,7 @@
 
 - When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
 
-- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screensho 2](https://i.imgur.com/pwTCkqm.jpg)
+- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
 
 - Due to difference in width calculation, med kits can spawn outside of the dome that indicate their spawn area. [Screenshot](https://i.imgur.com/VLUYH5R.jpg)
 
