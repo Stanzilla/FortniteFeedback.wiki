@@ -70,6 +70,12 @@
 
 - At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
 
+- Loot cards appear as black boxes when clicked. New Since 2.4.0 [Screenshot](https://i.imgur.com/13sNHwD.jpg)
+
+- You can get stuck in natural holes in the ground. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm)
+
+- Antenna events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
+
 ## Items
 
 - `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
