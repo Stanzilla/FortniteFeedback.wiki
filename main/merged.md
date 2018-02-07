@@ -38,6 +38,8 @@
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
 
+- Sometimes the players face away on the victory summary screen.
+
 - Encampment enemies can still spawn/run under terrain.
 
 - Players still randomly get kicked out of the party after a mission ends.
@@ -64,7 +66,7 @@
 
 - When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
 
-- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screensho 2](https://i.imgur.com/pwTCkqm.jpg)
+- Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
 
 - Due to difference in width calculation, med kits can spawn outside of the dome that indicate their spawn area. [Screenshot](https://i.imgur.com/VLUYH5R.jpg)
 
@@ -93,6 +95,14 @@
 - There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
 
 - At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
+
+- Loot cards appear as black boxes when clicked. New Since 2.4.0 [Screenshot](https://i.imgur.com/13sNHwD.jpg)
+
+- You can get stuck in natural holes in the ground. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm)
+
+- `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
+
+- Sometimes `Collect the Antenna` survivors do not spawn.
 
 ## Items
 

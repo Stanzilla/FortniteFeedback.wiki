@@ -74,7 +74,9 @@
 
 - You can get stuck in natural holes in the ground. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm)
 
-- Antenna events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
+- `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
+
+- Sometimes `Collect the Antenna` survivors do not spawn.
 
 ## Items
 
