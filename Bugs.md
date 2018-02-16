@@ -2,7 +2,7 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- Can't see player names in party list/screen when they join during a mission.
+- Player names in party list/screen show as `Connecting...` when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
@@ -38,8 +38,6 @@
 
 - Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
 
-- When you try to join a party via the friends list when the party is in the mission end screen, the client errors and kicks you.
-
 - Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
 
 - Due to difference in width calculation, med kits can spawn outside of the dome that indicate their spawn area. [Screenshot](https://i.imgur.com/VLUYH5R.jpg)
@@ -60,15 +58,11 @@
 
 - Sometimes quest and expedition collection screens are freezing up and not allowing you to collect your rewards.
 
-- Sometimes AI monsters freeze and don’t do anything and can’t be killed.
+- Sometimes monsters freeze and don’t do anything and can’t be killed.
 
-- Daily mission objectives are no longer glowing. Still have an "!" on the map
+- Some daily mission objectives are no longer glowing. Still have an "!" on the map
 
 - Destroyed traps still don't subtract from the build limit during missions
-
-- There is an audio glitch sometimes when people shoot automatic weapons, and it just. keeps. repeating.
-
-- At the end of a mission there's when awarded a chest there's a line showing in the screen from top to bottom. Looks like an artifact of some sort. (not visible anywhere else)
 
 - Loot cards appear as black boxes when clicked. New Since 2.4.0 [Screenshot](https://i.imgur.com/13sNHwD.jpg)
 
@@ -78,11 +72,21 @@
 
 - Sometimes `Collect the Antenna` survivors do not spawn.
 
+- You can walk outside of the boundaries of your Storm Shield.
+
+- Increasing difficulty on pylons beyond once doesn't increase Seasonal Gold.
+
+- Sometimes sound files playing are delayed/laggy during missions.
+
+- Entire game session gets randomly disconnected, players are unable to move (but the chat works). After we are unable to reconnect as session id is invalid.
+
 ## Items
 
 - `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
 
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
+
+- `Freedom's Herald` when aiming has no reticle, unless moving.
 
 ## Skills and Perks
 
@@ -94,15 +98,9 @@
 
 - `Fragment Flurry Jess` support squad bonus `Energized` tooltip still incorrectly shows a bonus of 10% even when evolved. (patch v2.1.0)
 
-- The '4-hit melee life gain' perks do NOT stack with `Sarah Claus` `Hearty Strikes` tactical perk. (patch v2.1.0)
-
-- The `Hearty Strikes` tactical perk has no effect at all even when using a weapon besides hardware or swords on `Blitzen Kyle` and `Sarah Claus` respectively. (patch v2.1.0)
-
-- `Survivalist` tactical perk still does not stack with `Survivalist` hero perk, despite no mention otherwise. (pre-patch v2.1.0)
-
-- If a hero with the `Survivalist` hero perk uses the `Survivalist` tactical perk, it only gives the hero perk healing (base 5), regardless of the tactical perk healing for twice as much (base 10). (pre-patch v2.1.0)
-
 - `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
+
+- Wall Launchers sometimes do not knock in the correct direction.
 
 ## Questionable Design
 
@@ -113,3 +111,5 @@
 - `Super People Llamas` give heroes in addition to survivors.
 
 - It costs less to craft up a Legendary `Sarah Claus` from epic quality than to buy her directly.
+
+- Smashers seem to be able to damage objectives now.
