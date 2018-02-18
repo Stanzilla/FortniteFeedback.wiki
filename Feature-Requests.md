@@ -85,3 +85,7 @@
 - Add an official API for the inventory, squads etc that lets players build tools for survivor min-maxing or other fancy stuff.
 
 - Add an option to reduce FPS when the game is in the background.
+
+- Add + / - buttons when buying something from the store that is available more than once for *every* item.
+
+- Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.

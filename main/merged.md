@@ -28,6 +28,8 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
+- `bad_module_info` crash every other client launch.
+
 - Player names in party list/screen show as `Connecting...` when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
@@ -92,7 +94,7 @@
 
 - Loot cards appear as black boxes when clicked. New Since 2.4.0 [Screenshot](https://i.imgur.com/13sNHwD.jpg)
 
-- You can get stuck in natural holes in the ground. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm)
+- Sometimes you can't build anything because of invisible obstacles. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm) [Screenshot](https://www.reddit.com/r/FORTnITE/comments/7ygu4f/blocked_due_to_obstacle_but_there_is_no_obstacle/)
 
 - `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
 
@@ -105,6 +107,8 @@
 - Sometimes sound files playing are delayed/laggy during missions.
 
 - Entire game session gets randomly disconnected, players are unable to move (but the chat works). After we are unable to reconnect as session id is invalid.
+
+- Difficulty increase pylons can spawn in the way of the tracks in `Deliver the Bomb` missions. [Screenshot](https://i.redd.it/b36do8zw1zg01.png)
 
 ## Items
 
@@ -130,15 +134,21 @@
 
 ## Questionable Design
 
-- Evolving to 4 star still defaults weapons to `Obsidian` instead of asking for choice/confirmation.
+- Evolving to 4 star defaults weapons to `Obsidian` instead of asking for choice/confirmation.
 
 - `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
 
 - `Super People Llamas` give heroes in addition to survivors.
 
-- It costs less to craft up a Legendary `Sarah Claus` from epic quality than to buy her directly.
-
 - Smashers seem to be able to damage objectives now.
+
+- Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
+
+- Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
+
+- Increasing a missions difficulty should be decided by a voting screen.
+
+- Weapons seem to lose durability faster since 2.5.0. [Thread](https://www.reddit.com/r/FORTnITE/comments/7y8p27/huge_nerfbug_on_durability/)
 
 # Feature Requests
 
@@ -227,4 +237,8 @@
 - Add an official API for the inventory, squads etc that lets players build tools for survivor min-maxing or other fancy stuff.
 
 - Add an option to reduce FPS when the game is in the background.
+
+- Add + / - buttons when buying something from the store that is available more than once for *every* item.
+
+- Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
 
