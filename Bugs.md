@@ -2,6 +2,8 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
+- `bad_module_info` crash every other client launch.
+
 - Player names in party list/screen show as `Connecting...` when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
@@ -113,3 +115,7 @@
 - It costs less to craft up a Legendary `Sarah Claus` from epic quality than to buy her directly.
 
 - Smashers seem to be able to damage objectives now.
+
+- Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
+
+- Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
