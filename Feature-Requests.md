@@ -34,8 +34,6 @@
 
 - Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
 
-- BluGlo: It is a bit underused atm, maybe make give the boost pylons on the map a larger radius and make them last forever? Add vehicles you can get at certain stations for BluGlo so you can travel the map a bit faster?
-
 - Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 
 - Energy: Please uncouple it from usable abilities. Not being able to sprint because you have to plan around your cooldowns is not fun.

@@ -30,7 +30,9 @@
 
 - `bad_module_info` crash every other client launch.
 
-- Player names in party list/screen show as `Connecting...` when they join during a mission.
+- On the mission end screen, the game can get stuck in `Returning to Homebase`.
+
+- Sometimes Player names in party list/screen are not shown and level as `0` when they join during a mission.
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
@@ -45,8 +47,6 @@
 - Encampment enemies can still spawn/run under terrain.
 
 - Players still randomly get kicked out of the party after a mission ends.
-
-- Only the first person that hits a loot llama can see the hit multiplier circle.
 
 - Submitting feedback lags the client for 5+ seconds.
 
@@ -67,8 +67,6 @@
 - Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
 
 - Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
-
-- Due to difference in width calculation, med kits can spawn outside of the dome that indicate their spawn area. [Screenshot](https://i.imgur.com/VLUYH5R.jpg)
 
 - Quest items can fall through the ground. [Screenshot](https://i.imgur.com/HGukD0s.jpg)
 
@@ -92,19 +90,11 @@
 
 - Destroyed traps still don't subtract from the build limit during missions
 
-- Loot cards appear as black boxes when clicked. New Since 2.4.0 [Screenshot](https://i.imgur.com/13sNHwD.jpg)
-
-- Sometimes you can't build anything because of invisible obstacles. [Video](https://dl.dropboxusercontent.com/s/oasepgmvmk6o836/2018-02-04_14-00-52.webm) [Screenshot](https://www.reddit.com/r/FORTnITE/comments/7ygu4f/blocked_due_to_obstacle_but_there_is_no_obstacle/)
-
 - `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
 
 - Sometimes `Collect the Antenna` survivors do not spawn.
 
-- You can walk outside of the boundaries of your Storm Shield.
-
-- Increasing difficulty on pylons beyond once doesn't increase Seasonal Gold.
-
-- Sometimes sound files playing are delayed/laggy during missions.
+- Increasing difficulty on pylons beyond once doesn't increase `Seasonal Gold`.
 
 - Entire game session gets randomly disconnected, players are unable to move (but the chat works). After we are unable to reconnect as session id is invalid.
 
@@ -120,17 +110,9 @@
 
 ## Skills and Perks
 
-- Tooltips for `Hearty Blade` and `Hearty Blows` show total health healed based off the hero healing modifier of the last highlighted hero.
-
-- Tooltip for `Hearty Strikes` (tactical bonus) shows total health healed like above, however it incorrectly states it is 'base health'.
-
-- `Blitzen Base Kyle` perk `Base M.D.` tooltip still shows incorrect values for the healing done. It says 13 base health, but in reality heals for 15 base health.
-
 - `Fragment Flurry Jess` support squad bonus `Energized` tooltip still incorrectly shows a bonus of 10% even when evolved. (patch v2.1.0)
 
 - `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
-
-- Wall Launchers sometimes do not knock in the correct direction.
 
 ## Questionable Design
 
@@ -185,8 +167,6 @@
 - T.E.D.D.Y. should not trigger propane tanks.
 
 - Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
-
-- BluGlo: It is a bit underused atm, maybe make give the boost pylons on the map a larger radius and make them last forever? Add vehicles you can get at certain stations for BluGlo so you can travel the map a bit faster?
 
 - Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 
