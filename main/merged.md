@@ -100,9 +100,19 @@
 
 - Difficulty increase pylons can spawn in the way of the tracks in `Deliver the Bomb` missions. [Screenshot](https://i.redd.it/b36do8zw1zg01.png)
 
+- Minimize/Maximize/Close buttons show even though game is in windowed-fullscreen fullscreen mode.
+
+- Soundtrack restarts while going into llama's tab in main menu.
+
+- Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
+
+- When you have two `Mini Reward Llama` to open, there is no `Claim all` button.
+
+- Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
+
 ## Items
 
-- `Ralphie's Revenge` sill shows 1 star after being evolved 3 times.
+- `Ralphie's Revenge` still shows as 1 star after being evolved 3 times.
 
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
 
