@@ -87,3 +87,5 @@
 - Add + / - buttons when buying something from the store that is available more than once for *every* item.
 
 - Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
+
+- Add the ability to hold the `Shift` button on the keyboard to recycle multiple copies of traps etc.

@@ -36,10 +36,6 @@
 
 - New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
 
-- Soldier grenades will use energy and consume a grenade but not throw it if you spam the button while holding down left click.
-
-- Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
-
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
 
 - Sometimes the players face away on the victory summary screen.
@@ -56,8 +52,6 @@
 
 - Transformation Keys are still bugged. I picked `Epic Survivor` but ended up using/wasting `Legendary Outlander` Key. Sometimes it just uses a different key than the one selected.
 
-- You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
-
 - Buying an the x10 inventory limit increase doesn't update the displayed inventory cap immediately.
 
 - Can't see other players on the minimap sometimes.
@@ -70,13 +64,9 @@
 
 - Quest items can fall through the ground. [Screenshot](https://i.imgur.com/HGukD0s.jpg)
 
-- You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
-
 - Quest: `Need more BluGlo` in Canny Valley (0/2 BluGlo Siphon in 70+ Missions, rewarding 5 Active Powercell) only requires you to 1/3 the Siphons. Other quests like that usually required 3/3.
 
 - `Corrosive Blade` is still broken, capping out at 10k (physical)/ 5k (elemental)
-
-- Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
 - When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
@@ -106,8 +96,6 @@
 
 - Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
 
-- When you have two `Mini Reward Llama` to open, there is no `Claim all` button.
-
 - Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
 
 ## Items
@@ -132,8 +120,6 @@
 
 - `Super People Llamas` give heroes in addition to survivors.
 
-- Smashers seem to be able to damage objectives now.
-
 - Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
 
 - Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
@@ -141,6 +127,18 @@
 - Increasing a missions difficulty should be decided by a voting screen.
 
 - Weapons seem to lose durability faster since 2.5.0. [Thread](https://www.reddit.com/r/FORTnITE/comments/7y8p27/huge_nerfbug_on_durability/)
+
+- Since the 3.0.0 update, Lobbers kill `Decoy` with one hit.
+
+- Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
+
+- You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
+
+- Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
+
+- You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
+
+- When you have two `Mini Reward Llama` to open, there is no `Claim All` button.
 
 # Feature Requests
 
@@ -231,4 +229,6 @@
 - Add + / - buttons when buying something from the store that is available more than once for *every* item.
 
 - Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
+
+- Add the ability to hold the `Shift` button on the keyboard to recycle multiple copies of traps etc.
 
