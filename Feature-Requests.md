@@ -50,6 +50,8 @@
 
 - Reduce screen shake from `Air Strike`.
 
+- Mark `Daily Quests` and `Twitch Quests` differently on the map. Use a blue exclamation mark for daily, and a purple one for Twitch quests.
+
 - Quest overflow. If you have a `Kill 500 x` quest, and the there is a follow up quest, the game should count kills exceeding the first part in the same game and grant you credit after you finish the mission. If you fail the mission, obviously progress to both is lost. Starting a mission knowing you only have to kill ~10 mobs to finish the current quest and then lose progress to the next quest because the games does not keep counting is really frustrating.
 
 ## Technical
