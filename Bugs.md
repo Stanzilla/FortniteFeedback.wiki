@@ -6,17 +6,11 @@
 
 - On the mission end screen, the game can get stuck in `Returning to Homebase`.
 
-- Sometimes Player names in party list/screen are not shown and level as `0` when they join during a mission.
-
-- New grenade arc sometimes gets stuck in that state and you can't throw it or fire your weapon.
-
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
 
 - Sometimes the players face away on the victory summary screen.
 
 - Encampment enemies can still spawn/run under terrain.
-
-- Players still randomly get kicked out of the party after a mission ends.
 
 - Submitting feedback lags the client for 5+ seconds.
 
@@ -66,8 +60,6 @@
 
 - Minimize/Maximize/Close buttons show even though game is in windowed-fullscreen fullscreen mode.
 
-- Soundtrack restarts while going into llama's tab in main menu.
-
 - Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
 
 - Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
@@ -88,6 +80,8 @@
 
 ## Questionable Design
 
+- There should not be any stat clamping.
+
 - Evolving to 4 star defaults weapons to `Obsidian` instead of asking for choice/confirmation.
 
 - `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
@@ -97,8 +91,6 @@
 - Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
 
 - Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
-
-- Increasing a missions difficulty should be decided by a voting screen.
 
 - Weapons seem to lose durability faster since 2.5.0. [Thread](https://www.reddit.com/r/FORTnITE/comments/7y8p27/huge_nerfbug_on_durability/)
 
