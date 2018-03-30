@@ -28,8 +28,6 @@
 
 - Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-- `bad_module_info` crash every other client launch.
-
 - On the mission end screen, the game can get stuck in `Returning to Homebase`.
 
 - Sometimes the ESC key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
@@ -48,10 +46,6 @@
 
 - Buying an the x10 inventory limit increase doesn't update the displayed inventory cap immediately.
 
-- Can't see other players on the minimap sometimes.
-
-- Can't see other players messages in chat sometimes.
-
 - Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
 
 - Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
@@ -59,8 +53,6 @@
 - Quest items can fall through the ground. [Screenshot](https://i.imgur.com/HGukD0s.jpg)
 
 - Quest: `Need more BluGlo` in Canny Valley (0/2 BluGlo Siphon in 70+ Missions, rewarding 5 Active Powercell) only requires you to 1/3 the Siphons. Other quests like that usually required 3/3.
-
-- `Corrosive Blade` is still broken, capping out at 10k (physical)/ 5k (elemental)
 
 - When someone friend requests you and you do the same, you get an error message, it should confirm the request instead.
 
@@ -76,19 +68,9 @@
 
 - `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
 
-- Sometimes `Collect the Antenna` survivors do not spawn.
-
-- Increasing difficulty on pylons beyond once doesn't increase `Seasonal Gold`.
-
-- Entire game session gets randomly disconnected, players are unable to move (but the chat works). After we are unable to reconnect as session id is invalid.
-
-- Difficulty increase pylons can spawn in the way of the tracks in `Deliver the Bomb` missions. [Screenshot](https://i.redd.it/b36do8zw1zg01.png)
-
-- Minimize/Maximize/Close buttons show even though game is in windowed-fullscreen fullscreen mode.
-
 - Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
 
-- Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
+- Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
 
 ## Items
 
@@ -106,8 +88,6 @@
 
 ## Questionable Design
 
-- There should not be any stat clamping.
-
 - Evolving to 4 star defaults weapons to `Obsidian` instead of asking for choice/confirmation.
 
 - `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
@@ -117,10 +97,6 @@
 - Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
 
 - Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
-
-- Weapons seem to lose durability faster since 2.5.0. [Thread](https://www.reddit.com/r/FORTnITE/comments/7y8p27/huge_nerfbug_on_durability/)
-
-- Since the 3.0.0 update, Lobbers kill `Decoy` with one hit.
 
 - Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
@@ -169,8 +145,6 @@
 - Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
 
 - Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
-
-- Energy: Please uncouple it from usable abilities. Not being able to sprint because you have to plan around your cooldowns is not fun.
 
 - Hero quad presets.
 

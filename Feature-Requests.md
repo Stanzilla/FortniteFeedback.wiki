@@ -36,8 +36,6 @@
 
 - Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 
-- Energy: Please uncouple it from usable abilities. Not being able to sprint because you have to plan around your cooldowns is not fun.
-
 - Hero quad presets.
 
 - Add a way to inspect player profiles via chat so we can look at people before we invite them.
