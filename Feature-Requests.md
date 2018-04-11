@@ -8,8 +8,6 @@
 
 - A new mission type where you can only use traps, no weapons.
 
-- Use the `Survive the Storm` voting screen to start main objectives in missions.
-
 - Let walls/floors cut into terrain when building, like it can in PvP.
 
 - Add a reputation system that gives a small reward when people give you a thumbs up after a mission to incentivise good behavior.
@@ -18,7 +16,7 @@
 
 - Ability to remove/replace traps without having to remove the base it is on.
 
-- Add a way to cancel a craft and increase the queue size, 10 is really small.
+- Add a way to cancel a craft.
 
 - Make healing pads like jump pads so they can't be levelled and make the value scale with the party.
 

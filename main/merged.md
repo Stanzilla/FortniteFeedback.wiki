@@ -10,19 +10,11 @@
 
 - Mini Boss traits need some trait combination vetting, some are way too hard, some way too easy.
 
-- Reduce enemy kill count requirement of the first part of `Evacuate the Shelter`.
-
 - Reduce `Repair the Shelter` module installation time so the mission can be done while avoiding the first assault wave as a bonus if you are really fast with finding them. Also See-Bot is quite useless after the module change.
 
 - Missions that don't involve building should use a different XP/Chest calculation than missions that do, so you don't have to spam floors at the end to get a better chest.
 
-- `Radar Towers` need a nerf to the BluGlo requirements and maybe use the range of the second expand step by default to make them more attractive.
-
 - Speed up the "building up" animation of module bots in `Repair the Shelter`
-
-## Classes
-
-- See [this awesome post](https://www.reddit.com/r/FORTnITE/comments/7loiya/its_time_for_pve_players_get_some_qol_buffs/droobwm/) by /u/Foryner for a few suggestions.
 
 # Bugs
 
@@ -72,6 +64,8 @@
 
 - Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
 
+- Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
+
 ## Items
 
 - `Ralphie's Revenge` still shows as 1 star after being evolved 3 times.
@@ -79,12 +73,6 @@
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
 
 - `Freedom's Herald` when aiming has no reticle, unless moving.
-
-## Skills and Perks
-
-- `Fragment Flurry Jess` support squad bonus `Energized` tooltip still incorrectly shows a bonus of 10% even when evolved. (patch v2.1.0)
-
-- `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
 
 ## Questionable Design
 
@@ -102,8 +90,6 @@
 
 - You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
 
-- Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
-
 - You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
 
 - When you have two `Mini Reward Llama` to open, there is no `Claim All` button.
@@ -118,8 +104,6 @@
 
 - A new mission type where you can only use traps, no weapons.
 
-- Use the `Survive the Storm` voting screen to start main objectives in missions.
-
 - Let walls/floors cut into terrain when building, like it can in PvP.
 
 - Add a reputation system that gives a small reward when people give you a thumbs up after a mission to incentivise good behavior.
@@ -128,7 +112,7 @@
 
 - Ability to remove/replace traps without having to remove the base it is on.
 
-- Add a way to cancel a craft and increase the queue size, 10 is really small.
+- Add a way to cancel a craft.
 
 - Make healing pads like jump pads so they can't be levelled and make the value scale with the party.
 

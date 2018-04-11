@@ -46,6 +46,8 @@
 
 - Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
 
+- Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
+
 ## Items
 
 - `Ralphie's Revenge` still shows as 1 star after being evolved 3 times.
@@ -53,12 +55,6 @@
 - `Wall Launcher` schematic from the store can come with no traits. [Thread](https://www.reddit.com/r/FORTnITE/comments/7khoxj/will_include_perks_on_wall_launcher/)
 
 - `Freedom's Herald` when aiming has no reticle, unless moving.
-
-## Skills and Perks
-
-- `Fragment Flurry Jess` support squad bonus `Energized` tooltip still incorrectly shows a bonus of 10% even when evolved. (patch v2.1.0)
-
-- `Dragon Slash` will do damage to See-Bot and to BluGlo pumps. Im not sure how many other friendly targets it may also affect, ie the present drop.
 
 ## Questionable Design
 
@@ -75,8 +71,6 @@
 - Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
 - You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
-
-- Can't shoot anomaly shards with normal weapons anymore, explosives and class abilities work.
 
 - You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
 
