@@ -36,8 +36,6 @@
 
 - Sometimes monsters freeze and don’t do anything and can’t be killed.
 
-- Some daily mission objectives are no longer glowing. Still have an "!" on the map
-
 - Destroyed traps still don't subtract from the build limit during missions
 
 - `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
@@ -48,11 +46,11 @@
 
 - Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
 
-- Train Track traps have no crit point when you melee them.
+- Rail Track traps have no crit point when you melee them.
 
-- Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him, sometimes up to 5 seconds.
+- Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem.
 
-- Rewards spawned from rescueing survivors from an antenna have a few seconds delay before they can be looted.
+- Sometimes rewards spawned from rescueing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
 
 ## Items
 
@@ -68,7 +66,7 @@
 
 - `Vindertech Disintegrator` now loads 3 cells at a time, but the total time to reload remains the same. EG: You can no longer fire, reload a round really quick, fire again. Instead the animation for that reload is MUCH longer and you are stuck unable to deal DPS with it. Overall, HUGE nerf to shotty and makes it feel MUCH clunkier.
 
-- `Super People Llamas` give heroes in addition to survivors.
+- `Super People Llamas` give heroes in addition to survivors. People llames should only give survivors and defenders, Hero llamas should only give heroes.
 
 - Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
 

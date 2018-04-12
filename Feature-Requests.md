@@ -24,8 +24,6 @@
 
 - Let us remove the last rail tile in front of the launcher in `Deliver the Bomb` missions.
 
-- Some sort of mechanic to directly get schematics at two or three star level when at high enough power/progress level.
-
 - A per-mission quest for Outlanders that rewards them for collecting Llamas for the team to provide more incentive for that.
 
 - T.E.D.D.Y. should not trigger propane tanks.
@@ -51,6 +49,20 @@
 - Quest overflow. If you have a `Kill 500 x` quest, and the there is a follow up quest, the game should count kills exceeding the first part in the same game and grant you credit after you finish the mission. If you fail the mission, obviously progress to both is lost. Starting a mission knowing you only have to kill ~10 mobs to finish the current quest and then lose progress to the next quest because the games does not keep counting is really frustrating.
 
 - Cast time for the `Hoverboard` should be a bit shorter.
+
+- A new trap that shoots projectiles out of the air.
+
+- Remove `Commander Level` cap. It is not very fun to see your experience bar fill up after every mission and not get your skill points. I really hope the game is tracking your gained XP in the background and players will be compensated as soon as the cap is removed.
+
+### Events
+
+#### Survive the Storm
+
+- Shorten `Survive the Storm` phase durations. 9 min is just too long and gets boring. 6min should be good? Maybe even shorter.
+
+- Cut down number of generators, this mode is more about running around permanently than actually surviving anything. In a 7 day mission I went from A to E, maybe half the amount of generators and increase spawn rate around the remaining ones instead?
+
+- Increased mob spawn around a more centered defend area with lesser generators would also make this mode feel way better. Less running, more shooting.
 
 ## Technical
 
@@ -84,8 +96,9 @@
 
 - Add an option to reduce FPS when the game is in the background.
 
-- Add + / - buttons when buying something from the store that is available more than once for *every* item.
-
 - Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
 
 - Add the ability to hold the `Shift` button on the keyboard to recycle multiple copies of traps etc.
+
+- Add a grace period at the start of a mission where you can change your Hero without having to leave the game.
+  - It happens quite often that people change their hero last minute in the lobby and you want to adjust for a better composition or that you forget that you had a quest and need to play on a different hero. I think a lot of player leaving during missions is caused by that. Adding a grace period instead of allowing hero switching in general prevents abuse and constant switching for small benefits.
