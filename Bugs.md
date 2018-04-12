@@ -48,6 +48,12 @@
 
 - Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
 
+- Train Track traps have no crit point when you melee them.
+
+- Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him, sometimes up to 5 seconds.
+
+- Rewards spawned from rescueing survivors from an antenna have a few seconds delay before they can be looted.
+
 ## Items
 
 - `Ralphie's Revenge` still shows as 1 star after being evolved 3 times.
