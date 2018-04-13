@@ -11,4 +11,6 @@ There seem to have been no gameplay changes since the last time this event was a
 
 - Increased mob spawn around a more centered defend area with lesser generators would also make this mode feel way better. Less running, more shooting.
 
+- Show a timer that counts down to the point where days are skippable. It is not right away after day starts and you end up camping a generator until you can finally hit `E` to start the vote.
+
 I would love it if people could state their opinion about the event in general, my pain points and suggestions and how to fix them. Also still looking forward to more people contributing to the wiki. I still think having a centralized hub around Fortnite issues and feedback would help the developers out a lot when trying to figure out what to do next.

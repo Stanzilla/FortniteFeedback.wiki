@@ -46,11 +46,13 @@
 
 - Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
 
-- Rail Track traps have no crit point when you melee them.
+- Rail `Tracks` traps have no crit point when you melee them.
 
 - Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem.
 
 - Sometimes rewards spawned from rescueing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
+
+- Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
 
 ## Items
 
