@@ -59,7 +59,5 @@ typings/
 
 # next.js build output
 .next
-
-main/Balance.md
-main/Bugs.md
-main/Feature-Requests.md
+main/*.md
+!main/merged.md
