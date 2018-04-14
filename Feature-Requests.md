@@ -49,11 +49,11 @@
 
 * On Windows, make the taskbar icon flash when the game is in the background and a mission starts, you get a chat message or there is a voting screen up.
 
-* Ability to switch the audio output device in-game.
+* Add the ability to switch the audio output device in-game.
 
-* Ability to mute audio via a keybind.
+* Add the ability to mute audio via a keybind.
 
-* In-game display of the hidden `Commander Level`.
+* Add in-game display of the hidden `Commander Level`.
 
 * Make stack caps more noticable in the UI, add a warning or a blinking border or something like that. Ran around with 1000 people for ages without knowing there is a cap.
 
@@ -69,6 +69,8 @@
 
 * Add a voting screen for starting main mission objectives.
 
+* Add an elemental type icon on schematics and weapons in the inventory.
+
 ### Changes
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
@@ -80,8 +82,6 @@
 * Make healing pads like jump pads so they can't be levelled and make their value scale with the party.
 
 * Let us remove the last rail tile in front of the launcher in `Deliver the Bomb` missions.
-
-* T.E.D.D.Y. should not trigger propane tanks.
 
 * Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
 
@@ -97,15 +97,18 @@
 
 * Mark `Daily Quests` and `Twitch Quests` differently on the map. Use a blue exclamation mark for daily, and a purple one for Twitch quests.
 
-* Cast time for the `Hoverboard` should be a bit shorter it really takes quite a long time.
-
 * Remove the `Commander Level` cap. It is not very fun to see your experience bar fill up after every mission and not get your skill points. I really hope the game is tracking your gained XP in the background and players will be compensated as soon as the cap is removed.
 
 * `Energy Ammo` should not use `Bacon` as a crafting material, it makes it way too expensive to even consider using it.
 
 * Soldier's `Shockwave` should prevent fall damage.
 
-* Looting should work while on a `Hoverboard`.
+* `Hoverboard`:
+  * Looting should work while on a `Hoverboard`.
+
+  * Cast time for the `Hoverboard` should be a bit shorter it really takes quite a long time.
+
+  * Any combat button should dismount from Hoverboard
 
 * Make the end of the game screens faster, having to hit `ESC` twice and then still having to wait for the timer is super weird. Maybe merge points and chest screens and also display statistics on it.
 
@@ -118,6 +121,10 @@
 * Consolidate more world chat servers, some of them are super empty.
 
 * Better AFK detection.
+
+* Make the voting screen not block input after you made your choice, let us vote with keyboard shortcuts, `Y` do confirm etc. and move it out of the way after you voted.
+
+* Defenders should not trigger `Propane Tank`s.
 
 ## Events
 

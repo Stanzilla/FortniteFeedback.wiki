@@ -13,6 +13,12 @@ There seem to have been no gameplay changes since the last time this event was a
 
 * Show a timer that counts down to the point where days are skippable. It is not right away after day starts and you end up camping a generator until you can finally hit `E` to start the vote.
 
+## Quests
+
+* Almost frustration free to complete, not many quest objectives that need more than one mission.
+
+* Pretty boring flow since it was just "go there, click/loot x"
+
 ## Bugs
 
 * You can get stuck inside of generators. [Thread](https://www.reddit.com/r/FORTnITE/comments/8bzwei/7_day_nightfall_glitch/)
