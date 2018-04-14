@@ -67,6 +67,8 @@
 
 * Add a `Report` option to the right click player menu.
 
+* Add a voting screen for starting main mission objectives.
+
 ### Changes
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
@@ -114,6 +116,8 @@
 * Make side/daily quest objectives show up on the map consistently. Currently some show up, some don't.
 
 * Consolidate more world chat servers, some of them are super empty.
+
+* Better AFK detection.
 
 ## Events
 
