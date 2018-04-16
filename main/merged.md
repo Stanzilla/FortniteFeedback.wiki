@@ -18,9 +18,9 @@
 
 * Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
 
-* On the mission end screen, the game can get stuck in `Returning to Homebase`.
+* On the mission end screen, the game can get stuck in `Returning to Homebase` or just at the start of it. [Thread](https://www.reddit.com/r/FORTnITE/comments/8c9g1t/well_i_have_to_restart_my_game_everytime_when_a/)
 
-* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot.
+* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot. Specifically, it happens when the game screen  changes while you are tabbed out, let's say goes from mission success summary to reward claim screen.
 
 * Sometimes the players face away on the victory summary screen.
 
@@ -60,13 +60,11 @@
 
 * Rail `Tracks` traps have no crit point when you melee them.
 
-* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again, while the ability still has not gone off, costs you Energy again.
+* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again.
 
-* Sometimes rewards spawned from rescueing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
+* Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
-
-* `Fort is under attack` voice warning
 
 * Sometimes sometimes the `A.T.L.A.S.`es can be invisible.
 
@@ -185,7 +183,7 @@
 
 * Let us remove the last rail tile in front of the launcher in `Deliver the Bomb` missions.
 
-* Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
+* Reduce `Taking on husks` and `Fort is under attack` voice warnings, they trigger way too often, even when a single monster is just hitting stairs in the woods.
 
 * Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 

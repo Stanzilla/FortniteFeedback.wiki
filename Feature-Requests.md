@@ -83,7 +83,7 @@
 
 * Let us remove the last rail tile in front of the launcher in `Deliver the Bomb` missions.
 
-* Relax the "Fort is under attack" voice notice, it triggers way too fast/often.
+* Reduce `Taking on husks` and `Fort is under attack` voice warnings, they trigger way too often, even when a single monster is just hitting stairs in the woods.
 
 * Storm Zone bonus rewards: The current limit on how many you can get per day(/hour?) is not communicated very well, so often times the group ends up guessing if/when you will get them again.
 
