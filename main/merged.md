@@ -1,3 +1,4 @@
+Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 
 # Balance
 
 * Hero upgrades: Upgrading a Hero from Epic to Legendary takes 4 weeks when there is no event that rewards extra Flux. Feels a bit too long?
@@ -62,13 +63,21 @@
 
 * Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again.
 
-* Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
+* Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, in this case, the survivor itself, this problem occurs.
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
 
 * Sometimes sometimes the `A.T.L.A.S.`es can be invisible.
 
 * Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg)
+
+* Improved AI for `Survivors`. The don't act very smart when you are trying to protect them, camping in gas clouds, runting into groups etc. [Example](https://www.reddit.com/r/FORTnITE/comments/8cxlye/why_does_every_survivor_have_suicidal_tendencies/)
+
+* While in `Windowed Fullscreen`mode, when you press the `Windows Key` on your keyboard to open the start menu, then click on the `Fortnite` window again, mouse functions to not work. If you then hit `ESC` to open a menu, then close it again, mouse functions work again. [Epic Thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/284850-client-mouse-functions-lost-in-fullscreen-windowed-mode)
+
+* `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
+
+* Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
 
 ## Items
 
@@ -171,6 +180,14 @@
 
 * Add an elemental type icon on schematics and weapons in the inventory.
 
+* New Gamemode idea [Thread](https://www.reddit.com/r/FORTnITE/comments/8codbd/new_game_mode_idea_invadeattack_the_castlebase/c)
+
+* A filter for the map where you can toggle on/off the visibility of certain mission types.
+
+* Vote for Extraction. [Thread](https://www.reddit.com/r/FORTnITE/comments/8dn7u3/vote_for_extraction/)
+
+* Option to disable auto switching to the next one when placing traps and running out of the same.
+
 ### Changes
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
@@ -226,6 +243,10 @@
 
 * Defenders should not trigger `Propane Tank`s.
 
+* Decouple `T.E.D.D.Y.` and Llamas. You should be able to do DPS without wasting a Llama.
+
+* Damage from the `Shared Hero Damage` map modifier should not interrupt looting.
+
 ## Events
 
 ### Survive the Storm
@@ -240,5 +261,6 @@
 
 * S'ploders (Propanes) will now pick up unexploded bottles. [Thread](https://www.reddit.com/r/FORTnITE/comments/8bnicf/sploders_propanes_will_now_pick_up_unexploded/)
 
-* `Going Commando` no longer starts auto-firing when you activate it.
+* Mission modifier and rewards display was condensed to no longer have text labels. Bad for modifiers. [Thread](https://www.reddit.com/r/FORTnITE/comments/8ejbx6/why_epic_now_i_cant_really_tell_what_those/)
 
+Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 

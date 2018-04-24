@@ -46,13 +46,21 @@
 
 * Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again.
 
-* Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, this problem occurs.
+* Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, in this case, the survivor itself, this problem occurs.
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
 
 * Sometimes sometimes the `A.T.L.A.S.`es can be invisible.
 
 * Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg)
+
+* Improved AI for `Survivors`. The don't act very smart when you are trying to protect them, camping in gas clouds, runting into groups etc. [Example](https://www.reddit.com/r/FORTnITE/comments/8cxlye/why_does_every_survivor_have_suicidal_tendencies/)
+
+* While in `Windowed Fullscreen`mode, when you press the `Windows Key` on your keyboard to open the start menu, then click on the `Fortnite` window again, mouse functions to not work. If you then hit `ESC` to open a menu, then close it again, mouse functions work again. [Epic Thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/284850-client-mouse-functions-lost-in-fullscreen-windowed-mode)
+
+* `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
+
+* Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
 
 ## Items
 

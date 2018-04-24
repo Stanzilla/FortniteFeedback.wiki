@@ -71,6 +71,14 @@
 
 * Add an elemental type icon on schematics and weapons in the inventory.
 
+* New Gamemode idea [Thread](https://www.reddit.com/r/FORTnITE/comments/8codbd/new_game_mode_idea_invadeattack_the_castlebase/c)
+
+* A filter for the map where you can toggle on/off the visibility of certain mission types.
+
+* Vote for Extraction. [Thread](https://www.reddit.com/r/FORTnITE/comments/8dn7u3/vote_for_extraction/)
+
+* Option to disable auto switching to the next one when placing traps and running out of the same.
+
 ### Changes
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
@@ -104,11 +112,11 @@
 * Soldier's `Shockwave` should prevent fall damage.
 
 * `Hoverboard`:
-  * Looting should work while on a `Hoverboard`.
+  * Looting and crafting should work while on a `Hoverboard`.
 
   * Cast time for the `Hoverboard` should be a bit shorter it really takes quite a long time.
 
-  * Any combat button should dismount from Hoverboard
+  * Any combat button should dismount from Hoverboard.
 
 * Make the end of the game screens faster, having to hit `ESC` twice and then still having to wait for the timer is super weird. Maybe merge points and chest screens and also display statistics on it.
 
@@ -125,6 +133,10 @@
 * Make the voting screen not block input after you made your choice, let us vote with keyboard shortcuts, `Y` do confirm etc. and move it out of the way after you voted.
 
 * Defenders should not trigger `Propane Tank`s.
+
+* Decouple `T.E.D.D.Y.` and Llamas. You should be able to do DPS without wasting a Llama.
+
+* Damage from the `Shared Hero Damage` map modifier should not interrupt looting.
 
 ## Events
 
