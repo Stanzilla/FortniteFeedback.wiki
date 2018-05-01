@@ -83,8 +83,6 @@
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
 
-* Let us craft lesser tier schematics with higher tier mats.
-
 * Enable the ability to remove/replace traps without having to remove the base tile it is on.
 
 * Make healing pads like jump pads so they can't be levelled and make their value scale with the party.

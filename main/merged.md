@@ -1,4 +1,4 @@
-Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 
+Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 
 # Balance
 
 * Hero upgrades: Upgrading a Hero from Epic to Legendary takes 4 weeks when there is no event that rewards extra Flux. Feels a bit too long?
@@ -31,8 +31,6 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * If you disconnect during a mission and then reconnect you don't get all the points credited that you had before.
 
-* Buying an the x10 `Armory Slot Token` doesn't update the displayed inventory cap immediately.
-
 * Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
 
 * Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
@@ -57,12 +55,9 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
 
-* Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
-
 * Rail `Tracks` traps have no crit point when you melee them.
 
-* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again.
-
+* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again. [4.0.0 Update]: Can still happen, mostly through lag though. Otherwise way better now.
 * Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, in this case, the survivor itself, this problem occurs.
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
@@ -78,6 +73,12 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
 
 * Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
+
+* `Encamptments` can spawn inside of the the `Rift`. [Screenshot](https://i.imgur.com/ZdVR1at.jpg)
+
+* Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
+
+* Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
 
 ## Items
 
@@ -95,10 +96,6 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * `Super People Llamas` give heroes in addition to survivors. People llames should only give survivors and defenders, Hero llamas should only give heroes.
 
-* Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
-
-* Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
-
 * Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
 * You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
@@ -106,6 +103,8 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
 
 * When you have two `Mini Reward Llama` to open, there is no `Claim All` button.
+
+* `Cozy Campfire` loses charges from overhealing.
 
 # Feature Requests
 
@@ -192,8 +191,6 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Let walls/floors cut into terrain when building, like it can in PvP.
 
-* Let us craft lesser tier schematics with higher tier mats.
-
 * Enable the ability to remove/replace traps without having to remove the base tile it is on.
 
 * Make healing pads like jump pads so they can't be levelled and make their value scale with the party.
@@ -221,11 +218,11 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * Soldier's `Shockwave` should prevent fall damage.
 
 * `Hoverboard`:
-  * Looting should work while on a `Hoverboard`.
+  * Looting and crafting should work while on a `Hoverboard`.
 
   * Cast time for the `Hoverboard` should be a bit shorter it really takes quite a long time.
 
-  * Any combat button should dismount from Hoverboard
+  * Any combat button should dismount from Hoverboard.
 
 * Make the end of the game screens faster, having to hit `ESC` twice and then still having to wait for the timer is super weird. Maybe merge points and chest screens and also display statistics on it.
 
@@ -262,5 +259,7 @@ Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * S'ploders (Propanes) will now pick up unexploded bottles. [Thread](https://www.reddit.com/r/FORTnITE/comments/8bnicf/sploders_propanes_will_now_pick_up_unexploded/)
 
 * Mission modifier and rewards display was condensed to no longer have text labels. Bad for modifiers. [Thread](https://www.reddit.com/r/FORTnITE/comments/8ejbx6/why_epic_now_i_cant_really_tell_what_those/)
+
+* Party and Group chat were merged.
 
 Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 

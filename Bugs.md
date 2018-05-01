@@ -14,8 +14,6 @@
 
 * If you disconnect during a mission and then reconnect you don't get all the points credited that you had before.
 
-* Buying an the x10 `Armory Slot Token` doesn't update the displayed inventory cap immediately.
-
 * Rockets from `Air Strike` and projectiles from `Tiny Instrument` and bazookas can can remain visible on the ground/stuck in objects after they explode.
 
 * Monsters can be invisible: [Screenshot](https://i.imgur.com/0IX6ilL.jpg) [Screenshot 2](https://i.imgur.com/pwTCkqm.jpg)
@@ -40,12 +38,9 @@
 
 * Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
 
-* Outlander fragment textures get corrupted when used. [Screenshot](https://i.imgur.com/SUE6gux.jpg)
-
 * Rail `Tracks` traps have no crit point when you melee them.
 
-* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again.
-
+* Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again. [4.0.0 Update]: Can still happen, mostly through lag though. Otherwise way better now.
 * Sometimes rewards spawned from rescuing survivors from an antenna have a few seconds delay before they can be looted. This seems to be the same problem as above, when the reward box spawns, it falls down a few centimeters, when it can't land due to obstacles in the way, in this case, the survivor itself, this problem occurs.
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
@@ -61,6 +56,12 @@
 * `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
 
 * Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
+
+* `Encamptments` can spawn inside of the the `Rift`. [Screenshot](https://i.imgur.com/ZdVR1at.jpg)
+
+* Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
+
+* Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
 
 ## Items
 
@@ -78,10 +79,6 @@
 
 * `Super People Llamas` give heroes in addition to survivors. People llames should only give survivors and defenders, Hero llamas should only give heroes.
 
-* Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
-
-* Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
-
 * Only the party leader can invite others whilst in a mission, even if it's set to public. For others trying to join through the friends list, they can only join the party leader, all other member's games are listed as `Private`.
 
 * You can end up in a situation where there is no mission available to complete your main quest. There should always be one available.
@@ -89,3 +86,5 @@
 * You can get the `Play with Others (Plankerton)` or `Play with Others (Stonewood)` daily quest even though you are high level.
 
 * When you have two `Mini Reward Llama` to open, there is no `Claim All` button.
+
+* `Cozy Campfire` loses charges from overhealing.
