@@ -1,4 +1,5 @@
-Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 
+Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback)
+
 # Balance
 
 * Hero upgrades: Upgrading a Hero from Epic to Legendary takes 4 weeks when there is no event that rewards extra Flux. Feels a bit too long?
@@ -79,6 +80,8 @@ Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * Some props are flying in the air instead of being in the ground. [Screenshot](https://i.imgur.com/4tHWFrZ.jpg)
 
 * Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
+
+* `Anatomy Lessons` support bonus is bugged, + 14% crit chance instead of 20%.
 
 ## Items
 
@@ -262,4 +265,6 @@ Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Party and Group chat were merged.
 
-Updated for: Patch 3.6.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback) 
+* Looting `People` when at cap now displays an extra message for that. [Screenshot](https://i.imgur.com/Euepe5H.jpg)
+
+Updated for: Patch 4.0.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback)

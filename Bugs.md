@@ -63,6 +63,8 @@
 
 * Objective points can be invisble on the map. [Screenshot](https://i.imgur.com/3NmFdH2.jpg)
 
+* `Anatomy Lessons` support bonus is bugged, + 14% crit chance instead of 20%.
+
 ## Items
 
 * `Ralphie's Revenge` still shows as 1 star after being evolved 3 times.
