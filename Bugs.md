@@ -1,10 +1,10 @@
 # Bugs
 
-* Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
+* Day changes and people joining a game lag every client.
 
 * On the mission end screen, the game can get stuck in `Returning to Homebase` or just at the start of it. [Thread](https://www.reddit.com/r/FORTnITE/comments/8c9g1t/well_i_have_to_restart_my_game_everytime_when_a/)
 
-* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot. Specifically, it happens when the game screen  changes while you are tabbed out, let's say goes from mission success summary to reward claim screen.
+* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot. Specifically, it happens when the game screen changes while you are tabbed out, let's say goes from mission success summary to reward claim screen.
 
 * Sometimes the players face away on the victory summary screen.
 
@@ -36,10 +36,6 @@
 
 * `Collect the Antenna` various bugs [thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/302476-3-6-0-survivor-relay-tower-survivor-count-missing).
 
-* Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
-
-* Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
-
 * Rail `Tracks` traps have no crit point when you melee them.
 
 * Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again. [4.0.0 Update]: Can still happen, mostly through lag though. Otherwise way better now.
@@ -47,15 +43,11 @@
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
 
-* Sometimes sometimes the `A.T.L.A.S.`es can be invisible.
-
-* Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg)
+* Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg) (Still in 4.2.0)
 
 * Improved AI for `Survivors`. The don't act very smart when you are trying to protect them, camping in gas clouds, runting into groups etc. [Example](https://www.reddit.com/r/FORTnITE/comments/8cxlye/why_does_every_survivor_have_suicidal_tendencies/)
 
 * While in `Windowed Fullscreen`mode, when you press the `Windows Key` on your keyboard to open the start menu, then click on the `Fortnite` window again, mouse functions to not work. If you then hit `ESC` to open a menu, then close it again, mouse functions work again. [Epic Thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/284850-client-mouse-functions-lost-in-fullscreen-windowed-mode)
-
-* `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
 
 * Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
 

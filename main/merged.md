@@ -1,8 +1,6 @@
-Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback)
+Updated for: Patch 4.2.0 | [The Fortnite Feedback Wiki](https://github.com/Stanzilla/FortniteFeedback)
 
 # Balance
-
-* Hero upgrades: Upgrading a Hero from Epic to Legendary takes 4 weeks when there is no event that rewards extra Flux. Feels a bit too long?
 
 * Defenders: Unlimited ammo and no durability reduce on weapons probably enough to make them useful? More in [this great thread](https://www.reddit.com/r/FORTnITE/comments/7lb0xy/discussion_defenders/) by /u/Persona1st
 
@@ -14,15 +12,13 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Missions that don't involve building should use a different XP/Chest calculation than missions that do, so you don't have to spam floors at the end to get a better chest.
 
-* Speed up the "building up" animation of module bots in `Repair the Shelter`
-
 # Bugs
 
-* Any stat/points calculation lags every client. This includes day changes, people in the lobby leveling their survivors, usings boost or joining the game.
+* Day changes and people joining a game lag every client.
 
 * On the mission end screen, the game can get stuck in `Returning to Homebase` or just at the start of it. [Thread](https://www.reddit.com/r/FORTnITE/comments/8c9g1t/well_i_have_to_restart_my_game_everytime_when_a/)
 
-* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot. Specifically, it happens when the game screen  changes while you are tabbed out, let's say goes from mission success summary to reward claim screen.
+* Sometimes the `ESC` key stops working and the mouse cursor disappears. Happens when alt-tabbing out a lot. Specifically, it happens when the game screen changes while you are tabbed out, let's say goes from mission success summary to reward claim screen.
 
 * Sometimes the players face away on the victory summary screen.
 
@@ -54,10 +50,6 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * `Collect the Antenna` various bugs [thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/302476-3-6-0-survivor-relay-tower-survivor-count-missing).
 
-* Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
-
-* Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
-
 * Rail `Tracks` traps have no crit point when you melee them.
 
 * Soldier's `Shockwave` sometimes can't be executed, delaying it until there is enough space around him. In general, all abilities that make the character jump do that, so `Smokebomb` etc has the same problem. Pressing the button again during that bug window, costs you the full `Energy` of the ability again. [4.0.0 Update]: Can still happen, mostly through lag though. Otherwise way better now.
@@ -65,15 +57,11 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Trap vulverable `Mini Boss` trait seems bugged. Does not take full damage from `Wall Darts` and `Ceiling Electric Field` and probably more.
 
-* Sometimes sometimes the `A.T.L.A.S.`es can be invisible.
-
-* Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg)
+* Propane Tanks don't render in greater distance. [Screenshot](https://i.imgur.com/LKN5PEx.jpg) (Still in 4.2.0)
 
 * Improved AI for `Survivors`. The don't act very smart when you are trying to protect them, camping in gas clouds, runting into groups etc. [Example](https://www.reddit.com/r/FORTnITE/comments/8cxlye/why_does_every_survivor_have_suicidal_tendencies/)
 
 * While in `Windowed Fullscreen`mode, when you press the `Windows Key` on your keyboard to open the start menu, then click on the `Fortnite` window again, mouse functions to not work. If you then hit `ESC` to open a menu, then close it again, mouse functions work again. [Epic Thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/284850-client-mouse-functions-lost-in-fullscreen-windowed-mode)
-
-* `Decoy` takes too much damage. [Fix Incoming] [Thread](https://www.reddit.com/r/FORTnITE/comments/8d1zhm/decoy_bugged_since_35/)
 
 * Antenna Survivors can now be attacked by monsters after they have been spawned, resulting in you not being able to rescue them if monsters kill them first.
 
@@ -117,10 +105,6 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 ### New Features
 
-* Add Flux upgrades for schematics and survivors.
-
-* Add a new type of Flux that lets you reroll traits on a schematic.
-
 * Add a new mission type where you can only use traps, no weapons.
 
 * Add a reputation system that gives a small reward when people give you a thumbs up after a mission to incentivise good behavior.
@@ -151,13 +135,12 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Add a way to cancel a craft.
 
-* Add a longer "charging up" animation to `Smasher`s charge so it can be baited properly.
-
 * Add Mass Looting: When you hold down the `E` button while the mouse cursor is pointing at a piece of loot, automatically loot everything around it as well.
 
 * Add votekicking to missions.
 
 * Add a way to start the game directly into `Save the World` or `Battle Royale` mode, skipping the selection screen.
+
 * Make chat tabs flash when there is a new message and the player is currently in a different tab and would miss it. Exclude `General` chat from that though.
 
 * On Windows, make the taskbar icon flash when the game is in the background and a mission starts, you get a chat message or there is a voting screen up.
@@ -176,7 +159,7 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
 
-* Founder Edition owners should have priority access to login queue.
+* Founder Edition owners should have priority access to login queue when the game goes F2P.
 
 * Add a `Report` option to the right click player menu.
 
@@ -218,10 +201,6 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 * Remove the `Commander Level` cap. It is not very fun to see your experience bar fill up after every mission and not get your skill points. I really hope the game is tracking your gained XP in the background and players will be compensated as soon as the cap is removed.
 
-* `Energy Ammo` should not use `Bacon` as a crafting material, it makes it way too expensive to even consider using it.
-
-* Soldier's `Shockwave` should prevent fall damage.
-
 * `Hoverboard`:
   * Looting and crafting should work while on a `Hoverboard`.
 
@@ -236,8 +215,6 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 * Load the player config file a bit earlier in the loading process so the first sound you hear is not super loud.
 
 * Make side/daily quest objectives show up on the map consistently. Currently some show up, some don't.
-
-* Consolidate more world chat servers, some of them are super empty.
 
 * Better AFK detection.
 
@@ -261,13 +238,13 @@ Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/Fort
 
 # Undocumented Changes
 
-* S'ploders (Propanes) will now pick up unexploded bottles. [Thread](https://www.reddit.com/r/FORTnITE/comments/8bnicf/sploders_propanes_will_now_pick_up_unexploded/)
+* S'ploders (Propanes) will now pick up unexploded bottles. [Thread](https://www.reddit.com/r/FORTnITE/comments/8bnicf/sploders_propanes_will_now_pick_up_unexploded/) (4.0.0)
 
-* Mission modifier and rewards display was condensed to no longer have text labels. Bad for modifiers. [Thread](https://www.reddit.com/r/FORTnITE/comments/8ejbx6/why_epic_now_i_cant_really_tell_what_those/)
+* Mission modifier and rewards display was condensed to no longer have text labels. Bad for modifiers. [Thread](https://www.reddit.com/r/FORTnITE/comments/8ejbx6/why_epic_now_i_cant_really_tell_what_those/) (4.1.0)
 
-* Party and Group chat were merged.
+* Party and Group chat were merged. (4.1.0)
 
-* Looting `People` when at cap now displays an extra message for that. [Screenshot](https://i.imgur.com/Euepe5H.jpg)
+* Looting `People` when at cap now displays an extra message for that. [Screenshot](https://i.imgur.com/Euepe5H.jpg) (4.1.0)
 
 # Upgrade System
 
@@ -351,8 +328,7 @@ These changes would need to be accomplied with number balancing for `Schematic X
 
 * Add a filter to the world map so I can quickly look at which missions reward what I currently need.
 
-
 The game already has too many things people try to min-max, no need to make new systems even more time consuming if adding them makes people play longer by itself.
 
 
-Updated for: Patch 4.2.0 | [The Fortnite Wiki](https://github.com/Stanzilla/FortniteFeedback)
+Updated for: Patch 4.2.0 | [The Fortnite Feedback Wiki](https://github.com/Stanzilla/FortniteFeedback)

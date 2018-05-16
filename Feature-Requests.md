@@ -4,10 +4,6 @@
 
 ### New Features
 
-* Add Flux upgrades for schematics and survivors.
-
-* Add a new type of Flux that lets you reroll traits on a schematic.
-
 * Add a new mission type where you can only use traps, no weapons.
 
 * Add a reputation system that gives a small reward when people give you a thumbs up after a mission to incentivise good behavior.
@@ -38,13 +34,12 @@
 
 * Add a way to cancel a craft.
 
-* Add a longer "charging up" animation to `Smasher`s charge so it can be baited properly.
-
 * Add Mass Looting: When you hold down the `E` button while the mouse cursor is pointing at a piece of loot, automatically loot everything around it as well.
 
 * Add votekicking to missions.
 
 * Add a way to start the game directly into `Save the World` or `Battle Royale` mode, skipping the selection screen.
+
 * Make chat tabs flash when there is a new message and the player is currently in a different tab and would miss it. Exclude `General` chat from that though.
 
 * On Windows, make the taskbar icon flash when the game is in the background and a mission starts, you get a chat message or there is a voting screen up.
@@ -63,7 +58,7 @@
 
 * Add a trade window so you don't have to drop items and rely on everyone else being a nice person and not steal what you want your friend to have.
 
-* Founder Edition owners should have priority access to login queue.
+* Founder Edition owners should have priority access to login queue when the game goes F2P.
 
 * Add a `Report` option to the right click player menu.
 
@@ -105,10 +100,6 @@
 
 * Remove the `Commander Level` cap. It is not very fun to see your experience bar fill up after every mission and not get your skill points. I really hope the game is tracking your gained XP in the background and players will be compensated as soon as the cap is removed.
 
-* `Energy Ammo` should not use `Bacon` as a crafting material, it makes it way too expensive to even consider using it.
-
-* Soldier's `Shockwave` should prevent fall damage.
-
 * `Hoverboard`:
   * Looting and crafting should work while on a `Hoverboard`.
 
@@ -123,8 +114,6 @@
 * Load the player config file a bit earlier in the loading process so the first sound you hear is not super loud.
 
 * Make side/daily quest objectives show up on the map consistently. Currently some show up, some don't.
-
-* Consolidate more world chat servers, some of them are super empty.
 
 * Better AFK detection.
 
