@@ -34,6 +34,8 @@
 
 * `Collect the Antenna` events still show the blue exclamation mark even though the survivor is already rescued. [Screenshot](https://i.imgur.com/vJeMfCQ.jpg)
 
+* `Collect the Antenna` various bugs [thread](https://www.epicgames.com/fortnite/forums/bug-reports/save-the-world-aa/302476-3-6-0-survivor-relay-tower-survivor-count-missing).
+
 * Quest `Party of 25` only counts survivors saved if YOU save them, team mates don't count.
 
 * Sometimes the Hoverboard can be invisible. [Screenshot](https://i.imgur.com/CKSdwp8.jpg)
